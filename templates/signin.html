@@ -1,0 +1,114 @@
+<!-- <h2>로그인</h2>
+<form method="POST">
+    아이디:<input name="username"/><br />
+    비밀번호:<input name="password" type="password"/><br />
+    <button type = "submit">로그인</button>
+</form>
+
+<a href="/signup">회훤가입 하러가기</a> -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>로그인</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            width: 320px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 25px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        .link {
+            margin-top: 15px;
+            display: block;
+            font-size: 13px;
+            color: #666;
+            text-decoration: none;
+        }
+
+        .link:hover {
+            text-decoration: underline;
+        }
+
+        .logo {
+            width: 50px;
+            height: 50px;
+            margin: 0 auto 15px auto;
+            background: #2563eb;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="logo">C</div>
+
+    <h2>로그인</h2>
+
+    <form method="POST">
+        <input name="username" placeholder="아이디 입력">
+        <input name="password" type="password" placeholder="비밀번호 입력">
+
+        <button type="submit">로그인</button>
+    </form>
+
+    <a href="/signup" class="link">회원가입 하러가기</a>
+
+</div>
+
+</body>
+</html>
